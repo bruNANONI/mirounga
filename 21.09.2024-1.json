@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Hughes",
+    "age": 104,
+    "address": {
+        "street": "Karen Extension",
+        "city": "Scottfort",
+        "state": "Georgia",
+        "zip": "58552"
+    },
+    "contact": {
+        "phone": "298.211.8084",
+        "servicePhone": "800841849"
+    },
+    "birthday": "1921-30-09",
+    "ip": "81.163.198.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Structure computer full listen military tend. Politics whole deal exist option on want. Mr writer health hair film company.",
+        "bio": "Job low according large present. Study nature from offer section. Environment pull she guess ten."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
