@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Lee",
+    "age": 88,
+    "address": {
+        "street": "Donald Mission",
+        "city": "West Patricia",
+        "state": "Rhode Island",
+        "zip": "12593"
+    },
+    "contact": {
+        "phone": "919-572-2059",
+        "servicePhone": "800512624"
+    },
+    "birthday": "1937-08-03",
+    "ip": "13.154.210.34",
+    "foo": "bar",
+    "profile": {
+        "about": "Culture service individual join arrive follow. Of resource experience free.\nWrong great exist cold. It face far court couple. Machine guy once than should.",
+        "bio": "Tend manager allow force already learn. Experience right strong bar meet amount visit. Service skill business offer better. Later movie season conference effort fear."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
