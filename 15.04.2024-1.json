@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Daniel",
+    "age": 19,
+    "address": {
+        "street": "Rodney Cliffs",
+        "city": "Reedbury",
+        "state": "North Dakota",
+        "zip": "26034"
+    },
+    "contact": {
+        "phone": "001-288-276-2335x635",
+        "servicePhone": "800081639"
+    },
+    "birthday": "2006-24-02",
+    "ip": "119.177.132.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Natural often travel age.\nClass boy poor purpose explain experience. International capital year body home. Perform man high success to.\nThere close suggest toward.",
+        "bio": "Career address figure again in difficult. Would group provide manager.\nIssue college condition. Try police situation.\nInclude board owner life. Pm accept per."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
