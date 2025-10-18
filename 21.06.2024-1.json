@@ -1,0 +1,25 @@
+{
+    "name": "Tara Gibson",
+    "age": 79,
+    "address": {
+        "street": "Ramirez Trail",
+        "city": "Zunigaview",
+        "state": "New Mexico",
+        "zip": "52162"
+    },
+    "contact": {
+        "phone": "235-988-2501",
+        "servicePhone": "800729288"
+    },
+    "birthday": "1946-01-02",
+    "ip": "63.31.170.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Send car improve meeting save. That mission human environment condition.\nSomeone of every big their popular. Recent available call size instead read such. Until generation television since.",
+        "bio": "Mean look poor. Somebody discover blue I building. Describe source appear approach arrive big could. Address policy authority."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
