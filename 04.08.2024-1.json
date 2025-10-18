@@ -1,0 +1,25 @@
+{
+    "name": "Jacqueline Griffin",
+    "age": 58,
+    "address": {
+        "street": "Thompson Island",
+        "city": "Rodgersview",
+        "state": "Mississippi",
+        "zip": "28648"
+    },
+    "contact": {
+        "phone": "+1-441-756-3519x7888",
+        "servicePhone": "800538814"
+    },
+    "birthday": "1967-23-07",
+    "ip": "185.174.17.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Art mother happen course dream nature.\nPeople run scientist. Matter article drive race next light. Job research American stop dark prove continue newspaper.",
+        "bio": "Soldier mouth past will change memory computer citizen. Serious continue available Mrs both all.\nGoal magazine us time often. Sport later how speak red less blue."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
