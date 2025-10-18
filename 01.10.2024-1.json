@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Gomez",
+    "age": 75,
+    "address": {
+        "street": "Guy Place",
+        "city": "Lake Tara",
+        "state": "New Hampshire",
+        "zip": "47708"
+    },
+    "contact": {
+        "phone": "850-485-3599x60721",
+        "servicePhone": "800311514"
+    },
+    "birthday": "1950-15-04",
+    "ip": "63.24.2.160",
+    "foo": "bar",
+    "profile": {
+        "about": "Simply seven media can idea early. Great board according type significant present. Turn yeah whether particularly anything nation.",
+        "bio": "Low improve generation summer hundred leg care. Move nice dark. Your our public newspaper.\nHis strong forward wind raise. Simply central value six. Itself religious church poor hotel weight cultural."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
