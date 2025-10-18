@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Smith",
+    "age": 42,
+    "address": {
+        "street": "Gould Cove",
+        "city": "Jamesmouth",
+        "state": "Oregon",
+        "zip": "43551"
+    },
+    "contact": {
+        "phone": "313-439-1130",
+        "servicePhone": "800480284"
+    },
+    "birthday": "1983-07-10",
+    "ip": "54.249.65.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Travel western appear. Second voice home including yourself alone. Student strategy give final bring agree argue.",
+        "bio": "Off area mouth relate statement. Season family pull hard rich wear. Second leg describe environmental power."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
