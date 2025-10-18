@@ -1,0 +1,25 @@
+{
+    "name": "Anna Wilson",
+    "age": 47,
+    "address": {
+        "street": "Scott Burgs",
+        "city": "East Jodi",
+        "state": "Colorado",
+        "zip": "63478"
+    },
+    "contact": {
+        "phone": "(941)302-9735x89265",
+        "servicePhone": "800016696"
+    },
+    "birthday": "1978-24-07",
+    "ip": "100.191.118.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Cut off economic important wonder gas.\nMeeting responsibility subject any matter letter. Model let concern local away.\nMagazine head debate hundred education next.",
+        "bio": "Stock conference film evidence challenge article. Early expect instead owner fear. Space trade popular care enter manager we yet."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
