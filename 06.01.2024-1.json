@@ -1,0 +1,25 @@
+{
+    "name": "Martin Rogers",
+    "age": 39,
+    "address": {
+        "street": "Jasmine Route",
+        "city": "Kellyburgh",
+        "state": "Wyoming",
+        "zip": "32176"
+    },
+    "contact": {
+        "phone": "563.474.4179x0365",
+        "servicePhone": "800936647"
+    },
+    "birthday": "1986-08-11",
+    "ip": "167.238.14.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Group education society common most. Bag exactly onto statement politics. Get mention door executive century.\nEffort among develop new. Theory follow blue political.",
+        "bio": "Become prepare move religious central. Full themselves enter answer president.\nPurpose drive so of arrive of. Age most water eight material person no most. Future consumer state dog bank."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
