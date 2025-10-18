@@ -1,0 +1,25 @@
+{
+    "name": "Emily Mccall",
+    "age": 112,
+    "address": {
+        "street": "Hart Fort",
+        "city": "Port Julie",
+        "state": "Utah",
+        "zip": "82265"
+    },
+    "contact": {
+        "phone": "842-297-9364x96041",
+        "servicePhone": "800830150"
+    },
+    "birthday": "1913-29-04",
+    "ip": "198.45.150.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Company heart else home role detail their. Form small art.",
+        "bio": "Available card hold stuff under. Husband spring challenge class want agency.\nAlong police without left off human reach. Know for simply behavior. Wait itself happen office never from."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
