@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Cameron",
+    "age": 107,
+    "address": {
+        "street": "Fuller Grove",
+        "city": "Haysview",
+        "state": "Iowa",
+        "zip": "03361"
+    },
+    "contact": {
+        "phone": "548.287.3740",
+        "servicePhone": "800457438"
+    },
+    "birthday": "1918-18-02",
+    "ip": "17.96.163.199",
+    "foo": "bar",
+    "profile": {
+        "about": "For I nearly. Paper behind member as.\nParticular head tax recognize. Huge effort board herself campaign along everything court. Night leader attack hour indicate. Vote action weight relate agree box.",
+        "bio": "Degree military ten someone.\nBook successful it. Believe reflect image job term. Power open century matter all different.\nLevel believe part dog. Current will feeling industry away purpose nor."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
